@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Little Days • Карта для родителей</title>
+<meta name="description" content="Семейные кафе, игровые центры и группы для малышей в Bournemouth, Poole и Ringwood. Цены, адреса, время встреч и запись.">
+<meta name="theme-color" content="#fffcf5">
+<link rel="icon" href="sun.svg"><link rel="stylesheet" href="leaflet.css"><link rel="stylesheet" href="style.css">
+<script defer src="leaflet.js"></script><script defer src="app.js"></script></head>
+<body>
+<header><img width="48" height="48" src="sun.svg" alt=""><div><strong>Little Days</strong><small>Bournemouth · Poole · Ringwood</small></div>
+<nav><button id="browse" class="on">Все места</button><button id="fav">♡ Избранное <span id="nf"></span></button><button id="about" aria-label="О карте">?</button></nav></header>
+<main><aside><section class="filters">
+<h1>Куда с малышом?</h1>
+<label class="search"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.3" fill="none"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" placeholder="Место, район или номер" aria-label="Поиск"></label>
+<div class="cats"><button data-cat="" class="on">Все</button><button data-cat="play"><i></i>Игровые</button><button data-cat="group"><i></i>Группы</button></div>
+<div class="pair"><select id="city" aria-label="Город"><option value="">Все города</option><option>Bournemouth</option><option>Poole</option><option>Ringwood</option></select>
+<select aria-label="День встреч" id="day"><option value="">День встречи</option><option value="Пн">Понедельник</option><option value="Вт">Вторник</option><option value="Ср">Среда</option><option value="Чт">Четверг</option><option value="Пт">Пятница</option></select></div>
+<div class="summary"><span id="count" aria-live="polite">Загрузка…</span><button id="reset">Сбросить</button><button id="toggle">Список</button></div>
+</section><div id="list"></div></aside>
+<div id="canvas"><div id="map" aria-label="Карта мест"></div><button id="fit">⌖ Все точки</button><div id="key"><span><i></i>Игры</span><span><i></i>Группы</span></div></div></main>
+<dialog id="info" aria-labelledby="title"><button class="close" aria-label="Закрыть">×</button><article></article></dialog>
+</body></html>

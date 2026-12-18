@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "leaflet": "1.9.4"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "python -m http.server 4173 -d dist"
+  },
+  "name": "dorset-little-days"
+}

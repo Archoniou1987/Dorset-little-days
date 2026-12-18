@@ -1,0 +1,52 @@
+*{box-sizing:border-box}
+:root{color:#183845;--teal:#00786f;--light:#dff4ee;--line:#e5e9e6;--orange:#db5914;--bg:#fffcf6;font:15px "Trebuchet MS",Arial,sans-serif}
+body{margin:0;background:var(--bg)}button,select,input{font:inherit;color:inherit}button,select{font-weight:600;cursor:pointer;border:0;border-radius:16px;background:none;padding:10px 14px}
+button:hover,.row:hover{background:#ecf4ef}button.on,button.primary,.route{background:var(--teal);color:white}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #d87134}
+header,nav,.cats,.search,.pair,.summary,.row,#key,.actions{display:flex;align-items:center;gap:9px}
+header{height:80px;padding:0 26px;border-bottom:1px solid var(--line)}
+strong,h1,h2{letter-spacing:-.8px;font-weight:800;margin:0}
+strong{font-size:27px;line-height:1.2}
+small{display:block;color:#576e73;font-size:12px;margin-top:3px}
+nav{margin-left:auto}nav button{border:1px solid #cfdeda;border-radius:24px}#about{border-radius:50%;width:40px}
+main{height:calc(100dvh - 80px);display:grid;grid-template-columns:clamp(360px,30vw,450px) 1fr}
+aside{background:#fff;display:flex;flex-direction:column;min-height:0;z-index:2;box-shadow:3px 0 14px #28535712}
+.filters{padding:22px 22px 0;background:var(--bg);border-bottom:1px solid var(--line)}
+h1{font-size:25px;margin-bottom:16px}
+.search,select{background:white;border:1px solid #d6e0db;border-radius:13px;padding:12px;color:#516c6c}
+input{border:none;min-width:0;flex:1;outline:0;background:none;color:#183845}.search:focus-within{border-color:var(--teal)}
+.cats,.pair{margin-top:12px;gap:6px}
+.cats button,select{font-size:14px;flex:auto;background:white;border:1px solid #d6e0db;padding:10px 6px}
+.cats .on{background:#193d46;color:white;border-color:#193d46}
+i{display:inline-block;width:10px;height:10px;background:var(--orange);border-radius:50%;margin-right:6px}
+[data-cat=group] i,#key span+span i{background:#009d8c}
+select{width:48%;padding-left:10px}
+.summary{justify-content:space-between;font-size:13px;color:#56716f;min-height:46px}.summary button{color:var(--teal);padding:7px}#toggle{display:none}
+#list{overflow:auto;flex:1}.row{gap:12px;padding:17px 20px;border-bottom:1px solid var(--line)}
+.row>button:first-child{display:flex;text-align:left;padding:0;align-items:flex-start;gap:13px;flex:1;min-width:0;background:none}
+.row b{font-size:16px;line-height:1.3}.row small{font-size:13px;font-weight:400;line-height:1.4}.when{color:var(--teal);font-weight:bold;font-size:13px;margin-top:6px}.flag{display:block;font-size:13px;color:#ab3c22;margin:5px 0}
+.num,.pin{display:grid;place-items:center;background:var(--teal);color:#fff;font-weight:800;border-radius:50%;width:32px;height:32px;flex:none;font-size:14px}
+.play{background:var(--orange)}.heart{color:#577570;font-size:24px;padding:5px}.saved{color:#cb4550}
+#canvas,#map{height:100%;position:relative;min-height:0}#map{background:#c8e8ed;isolation:isolate}
+.pin{border:2px solid white;box-shadow:0 2px 4px #20363647;width:100%;height:100%;font-size:13px}
+.leaflet-marker-icon:hover .pin,.leaflet-marker-icon:focus .pin{transform:scale(1.2)}
+.citytag{font:bold 16px "Trebuchet MS",Arial;white-space:nowrap;width:max-content;background:#ffe2ce;border:2px solid white;padding:4px 10px;border-radius:14px;box-shadow:0 2px 7px #54594425;transform:translate(-50%,-50%)}
+#key,#fit{position:absolute;z-index:3;background:#fffffff5;box-shadow:0 3px 12px #204c4c20;font-size:13px;border-radius:22px}
+#key{bottom:27px;left:16px;padding:11px 16px;font-weight:bold;gap:14px}#fit{right:16px;top:16px}
+.leaflet-control-attribution{font-size:10px!important}
+dialog{padding:0;border:0;background:var(--bg);color:inherit;border-radius:24px;width:min(468px,96vw);max-height:90dvh;box-shadow:0 18px 100px #13393345}
+dialog::backdrop{background:#102d3e66;backdrop-filter:blur(3px)}
+.close{position:sticky;float:right;top:10px;right:12px;background:white;box-shadow:0 1px 6px #0002;border-radius:50%;width:38px;height:38px;padding:0;font-size:27px}
+article{padding:26px;line-height:1.45}h2{font-size:24px;line-height:1.15;margin:13px 20px 10px 0}article p{margin:10px 0}
+article h3{margin:16px 0 4px;color:var(--teal);font-size:15px}article small{margin-top:15px}article a{color:var(--teal);overflow-wrap:anywhere}
+.session{padding:12px 15px;background:var(--light);border-radius:14px;margin:10px 0}
+.route{display:block;text-align:center;border-radius:14px;padding:11px 16px;color:white;text-decoration:none;font-weight:bold}
+.actions{margin:16px 0}.actions button{border:1px solid #cadad6;font-size:14px}
+.empty{padding:30px;text-align:center}
+@media(max-width:740px){
+header{height:63px;padding:0 10px;gap:5px}header img{width:34px}strong{font-size:20px}header small{display:none}nav{gap:4px}nav button{font-size:12px;padding:8px}#about{width:30px}
+main{display:flex;flex-direction:column;height:calc(100dvh - 63px)}aside{flex:none}.filters{padding:9px 10px 0}h1{display:none}
+.cats,.pair{margin-top:6px}.search{padding:8px 10px}input{font-size:16px}select,.cats button{padding:8px;font-size:13px}
+.summary{min-height:39px}#toggle{display:block;background:var(--teal);color:white;padding:7px 13px}
+#list,.listing #canvas{display:none}.listing aside{flex:1}.listing #list{display:block}
+#canvas{flex:1}#key{padding:8px 12px;bottom:23px;left:10px}#fit{top:10px;right:10px}
+.citytag{font-size:12px}.pin{font-size:12px}dialog{max-height:89dvh}article{padding:20px}}

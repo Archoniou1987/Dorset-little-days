@@ -1,0 +1,1498 @@
+[
+ {
+  "id": 1,
+  "lat": 50.7499,
+  "lng": -1.876775,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.littlepicklesplayroom.co.uk/"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Little Pickles Play Café",
+  "address": "723 Wimborne Road, Moordown, BH9 2AX",
+  "price": "До 6 мес. £4.50 с горячим напитком • 6–11 мес. £5 • с 1 года £6. Площадка для детей младше 5 лет.",
+  "family": "Один взрослый на ребёнка бесплатно, ещё один £1. Скидка £2 на каждого следующего ребёнка семьи.",
+  "booking": "Можно без записи. Для брони доступны три стола.",
+  "sessions": []
+ },
+ {
+  "id": 2,
+  "lat": 50.755114,
+  "lng": -1.874947,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://minimonsterscafe.co.uk/",
+   "https://findasoftplay.com/bournemouth/mini-monsters",
+   "https://minimonsters.bookedit.online/"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Mini Monsters Play Café",
+  "address": "960 Wimborne Road, Moordown, BH9 2DG",
+  "price": "0–5 лет. По каталогу, ползающие £4.50, ходящие £6.50.",
+  "family": "Двое детей одной семьи £12 по каталогу. Плату за взрослого уточните.",
+  "booking": "Сеанс 90 мин. Рекомендуют бронь, на месте при наличии мест. Сверьте тариф при оплате.",
+  "sessions": []
+ },
+ {
+  "id": 3,
+  "lat": 50.742762,
+  "lng": -1.879118,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://bcp.mumbler.co.uk/alis-wonderyard/",
+   "https://dorsetbuzz.co.uk/2026/12/13/alis-wonderyard-play-village-trove-winton/"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Ali’s Wonderyard",
+  "address": "Trove, 426–434 Wimborne Road, Winton, BH9 2EZ",
+  "price": "Малыши, которые ещё не ходят, £5.50. Уверенно ходящие £6.50. В анонсе группы до 18 мес. и от 18 мес. до 5 лет.",
+  "family": "Один взрослый включён. Доплаты и семейный тариф уточните.",
+  "booking": "Сеанс 1 час. Можно заранее или на месте. Каталог указывает до 6 лет. Для пятилетних лучше уточнить.",
+  "sessions": []
+ },
+ {
+  "id": 4,
+  "lat": 50.768348,
+  "lng": -1.899657,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://wildonesplaycafe.co.uk/stay-and-play",
+   "https://wildonesplaycafe.co.uk/book"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Wild Ones Play Café",
+  "address": "1442 Wimborne Road, Kinson, BH10 7AS",
+  "price": "На руках без игры бесплатно. До 6 мес. в зоне малышей £4. С 6 мес. до 4 лет £6.50. В ср час от £3.",
+  "family": "Двое детей одной семьи с одним родителем £10 за двоих. Плату за взрослого уточните.",
+  "booking": "Есть онлайн-запись на сеансы. Условия входа без брони уточните.",
+  "sessions": []
+ },
+ {
+  "id": 5,
+  "lat": 50.751786,
+  "lng": -1.892335,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.itsybitsyccino.co.uk/",
+   "https://findasoftplay.com/bournemouth/itsy-bitsyccino"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Itsy Bitsyccino",
+  "address": "62–64 Columbia Road, Bournemouth, BH10 4DX",
+  "price": "Ролевые игры для детей 0–6 лет по данным каталога. За первого ребёнка £6.50.",
+  "family": "Ещё £2 за каждого ребёнка той же семьи. Вся сумма идёт в счёт заказа в кафе. Плату за взрослого уточните.",
+  "booking": "Только без записи. Проверьте доступность в день визита. Утром возможны закрытые занятия.",
+  "sessions": []
+ },
+ {
+  "id": 6,
+  "lat": 50.723088,
+  "lng": -1.900985,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://lollipopscafe.com/"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Lollipops Play Café",
+  "address": "16 Landseer Road, Westbourne, BH4 9EH",
+  "price": "0–6 мес. £1 • 7–11 мес. £4.50 • с 12 мес. до 7 лет £5.50.",
+  "family": "Взрослые бесплатно. Скидка на второго ребёнка не указана.",
+  "booking": "Пн–пт живая очередь, до 2 часов. Последний вход в 14:00.",
+  "sessions": []
+ },
+ {
+  "id": 7,
+  "lat": 50.747446,
+  "lng": -1.878029,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://bookwhen.com/moomusic%21",
+   "https://www.dorsetmums.co.uk/soft-plays-and-play-cafes.html",
+   "https://www.facebook.com/profile.php?id=61571030955676"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Moo’s Brews Playrooms",
+  "address": "Moo Music, 648–650 Wimborne Road, Winton, BH9 2EH",
+  "price": "Mini Moo для 1–5 лет £8. Включает занятие и 30 мин игры. Кофейная стойка Moo’s Brews открыта во время игр.",
+  "family": "Брат или сестра £4 с одним полным билетом. Плату за взрослого уточните.",
+  "booking": "Запись через Bookwhen. По Dorset Mums, по утрам в будни можно без записи (0–5 лет). Стоимость без занятия и актуальность уточните.",
+  "sessions": []
+ },
+ {
+  "id": 8,
+  "lat": 50.720439,
+  "lng": -1.868509,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://roobidoos.co.uk/",
+   "https://bcp.mumbler.co.uk/soft-play-role-play-cafes/"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Roobidoos Soft Play & Role Play Village",
+  "address": "23 Bath Road, Bournemouth, BH1 2NN",
+  "price": "0–11 мес. £3.50 • 1–2 года £7.50 • 3–9 лет £9.50.",
+  "family": "Взрослый £1.50. Каталог упоминает скидку для братьев и сестёр, сумму уточните.",
+  "booking": "Есть онлайн-бронирование. Для входа без записи позвоните 01202 151215.",
+  "sessions": []
+ },
+ {
+  "id": 9,
+  "lat": 50.740631,
+  "lng": -1.863152,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.gigglescoffee.co.uk/"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Giggles Play Café",
+  "address": "280 Charminster Road, Bournemouth, BH8 9RT",
+  "price": "Giggles Town £6.50 за ребёнка. Точная возрастная граница не опубликована.",
+  "family": "Взрослые бесплатно. Тариф для второго ребёнка не указан.",
+  "booking": "На игру нужна запись на 75 мин. В кафе можно без брони.",
+  "sessions": []
+ },
+ {
+  "id": 10,
+  "lat": 50.769259,
+  "lng": -1.902689,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.thecosyvillage.com/",
+   "https://bcp.mumbler.co.uk/cosy-village-kids-play-cafe/"
+  ],
+  "status": "Закрыто",
+  "type": "play",
+  "name": "Cosy Village Role Play Café",
+  "address": "1609 Wimborne Road, Kinson, BH11 9AP",
+  "price": "Закрыто по данным BCP Mumbler с июня 2026 г. Действующие тарифы и возраст не подтверждены.",
+  "family": "Оплата за взрослых и второго ребёнка не подтверждена.",
+  "booking": "Сайт доступен, свободных сеансов при проверке не было. Не планируйте визит без подтверждения.",
+  "sessions": []
+ },
+ {
+  "id": 11,
+  "lat": 50.744943,
+  "lng": -1.825185,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://bhliveactive.org.uk/kids-parties/soft-play"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Littledown Centre · BH Live",
+  "address": "Chaseside, Bournemouth, BH7 7DX",
+  "price": "Младше 5 лет £3. Входит в детский абонемент BH Live Active.",
+  "family": "Обязательно присутствие взрослого. Его тариф и скидка для семьи не указаны.",
+  "booking": "Оплата в кафе. С абонементом получите браслет на стойке. В выходные возможны частные праздники.",
+  "sessions": []
+ },
+ {
+  "id": 12,
+  "lat": 50.727274,
+  "lng": -1.83956,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://luxplay.uk/",
+   "https://luxplay.uk/soft-play-bournemouth"
+  ],
+  "status": "Временно закрыто",
+  "type": "play",
+  "name": "LUXPLAY",
+  "address": "Unit 7, Sovereign Centre, 600 Christchurch Road, Boscombe, BH1 4SX",
+  "price": "Временно закрыто. Обычные цены за 2 часа — зона 0–3 года £4, основной лабиринт примерно до 11 лет от £8.",
+  "family": "Взрослые бесплатно. Скидка на второго ребёнка не указана.",
+  "booking": "Проверьте объявление на главной странице. Дату открытия и доступность сеансов уточните.",
+  "sessions": []
+ },
+ {
+  "id": 13,
+  "lat": 50.722119,
+  "lng": -1.875092,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://prevailjr.com/book-soft-play"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Prevail Junior",
+  "address": "Richmond Gardens Shopping Centre, Old Christchurch Road, Bournemouth, BH1 1EP",
+  "price": "Сенсорная игровая зона до 7 лет £5 за 2 часа. Последний час дня £2.",
+  "family": "Сопровождающие и братья или сёстры, которые не катаются, бесплатно. Для игры нужен детский билет.",
+  "booking": "Онлайн за 4 недели, до 6 детей в заказе. Для посещения без записи уточните наличие мест.",
+  "sessions": []
+ },
+ {
+  "id": 14,
+  "lat": 50.732206,
+  "lng": -1.836185,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.bcpleisure.co.uk/activities/soft-play/action-zone-kings-park",
+   "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/activities/sports-play/indoor-play/kings-park-action-zone",
+   "https://bcp.mumbler.co.uk/soft-play-role-play-cafes/"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Action Zone Soft Play",
+  "address": "Kings Park Leisure & Learning Centre, King’s Park Drive, Bournemouth, BH7 6JD",
+  "price": "До 5 лет включительно. Морская игровая зона. Совет BCP просит запросить стоимость у центра.",
+  "family": "Цены для взрослого и второго ребёнка не опубликованы.",
+  "booking": "По данным BCP, бронь обязательна. Открытая сессия 55 мин. Тел. 01202 817777.",
+  "sessions": []
+ },
+ {
+  "id": 15,
+  "lat": 50.720643,
+  "lng": -1.882178,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.dorsetmums.co.uk/soft-plays-and-play-cafes.html",
+   "https://www.facebook.com/FlamingNorasHQ"
+  ],
+  "status": "Не подтверждено",
+  "type": "play",
+  "name": "Spill the Beans Play Café",
+  "address": "The Avenue, 21 Commercial Road, Bournemouth, BH2 5RP",
+  "price": "Работу под этим названием подтвердить не удалось. Возраст и действующая цена неизвестны.",
+  "family": "Тарифы для взрослого и второго ребёнка не подтверждены.",
+  "booking": "Упоминается в Dorset Mums. Актуальной записи не найдено. Уточните у The Avenue до поездки.",
+  "sessions": []
+ },
+ {
+  "id": 16,
+  "lat": 50.746421,
+  "lng": -1.95175,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.lemurlandings.co.uk/times-and-prices/",
+   "https://www.lemurlandings.co.uk/fcimages/images/Lemur%20Landings%20Prices%202026.png"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Lemur Landings",
+  "address": "Tower Park, Yarrow Road, Poole, BH12 4NY",
+  "price": "Будни / пик. До года со взрослым £4.30 / £4.50. 12–23 мес. £8.50 / £8.75. 2–3 года £11 / £11.50. 4–11 лет £12.50 / £13.",
+  "family": "Взрослый £4.30 / £4.50. Для малыша до года один уже включён. Скидка на второго ребёнка не указана.",
+  "booking": "Пик в выходные и каникулы Dorset. Есть онлайн-запись. Сверьте тип сеанса и возможность входа без брони.",
+  "sessions": []
+ },
+ {
+  "id": 17,
+  "lat": 50.720743,
+  "lng": -1.965135,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://thearkpoolepark.co.uk/soft-play/"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "The Ark",
+  "address": "Poole Park, 82 Parkstone Road, Poole, BH15 2SF",
+  "price": "До года £1.50, на руках или в коляске до ползания бесплатно. До 3-летия £6.50 / £7.50, затем до 11 лет £7.50 / £8.50.",
+  "family": "Зритель £2.50. Скидка на второго ребёнка не указана.",
+  "booking": "Без брони. Первый тариф в учебные будни до 15:00, второй после 15:00, в выходные, каникулы и дни INSET.",
+  "sessions": []
+ },
+ {
+  "id": 18,
+  "lat": 50.73997,
+  "lng": -1.915985,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.junglecitysoftplay-poole.com/about-pricing",
+   "https://static.wixstatic.com/media/e496e7_4f4beedf31fe4cfb82ee57e149c35c3a~mv2.png"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Jungle City Soft Play",
+  "address": "Unit 4, Alder Hills Industrial Estate, 16 Alder Hills, Poole, BH12 4AR",
+  "price": "0–3 мес. бесплатно • 4–12 мес. £2.50 • 1–2 года £5.50 • 3–5 лет £7 • 6–12 лет £8.50.",
+  "family": "Двое взрослых на ребёнка бесплатно, каждый следующий £2. Скидка на второго ребёнка не указана.",
+  "booking": "Без брони. На главной указано до 10 лет, в прайсе до 12. Уточните для 11–12 лет и на границе 12 мес.",
+  "sessions": []
+ },
+ {
+  "id": 19,
+  "lat": 50.712367,
+  "lng": -1.986571,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://bcp.mumbler.co.uk/neptunes-soft-play/",
+   "https://wanderlog.com/place/details/1858147/neptunes-family-entertainment-centre",
+   "https://www.facebook.com/NeptunesPoole"
+  ],
+  "status": "Уточните перед поездкой",
+  "type": "play",
+  "name": "Neptunes Soft Play",
+  "address": "25A The Quay, Poole, BH15 1HJ",
+  "price": "0–6 лет. В отзыве встречается £4.50, действующий тариф не подтверждён.",
+  "family": "Цены для взрослого и второго ребёнка уточните.",
+  "booking": "По каталогу, над залом игровых автоматов, есть лифт. Бронь и открытие в день визита уточните.",
+  "sessions": []
+ },
+ {
+  "id": 20,
+  "lat": 50.761404,
+  "lng": -1.995348,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://bookwhen.com/peekaboo",
+   "https://peekabooandbrew.com/"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Peek-A-Boo & Brew",
+  "address": "214 Lower Blandford Road, Broadstone, BH18 8DX",
+  "price": "По форме записи, 0–2 года £3.50 и 2–4 года £5. В 2 года уточните выбор билета.",
+  "family": "Отдельный билет взрослого обязателен, цена не видна. Для двойни или тройни £5 за группу.",
+  "booking": "Bookwhen, 1 ч 45 мин. Сайт и запись указывают Lower Blandford Road вместо Macaulay Road.",
+  "sessions": []
+ },
+ {
+  "id": 21,
+  "lat": 50.762789,
+  "lng": -1.994965,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.thejunctionbroadstone.co.uk/what-we-do/kidz-kingdom-2/"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Kidz Kingdom · The Junction",
+  "address": "Station Approach, Broadstone, BH18 8AX",
+  "price": "0–9 лет. В будни £3.50. В выходные £4 для членов клуба, £4.75 для остальных.",
+  "family": "В выходные зритель или родитель £0.75. До двух взрослых на ребёнка. Скидка на второго не указана.",
+  "booking": "Сеанс 2 часа. Бронь за 24 часа по 01202 777766. Возможна частная аренда.",
+  "sessions": []
+ },
+ {
+  "id": 22,
+  "lat": 50.845616,
+  "lng": -1.792738,
+  "city": "Ringwood",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://barnyardsoftplay.com/play/",
+   "https://barnyardsoftplay.com/contact-us/"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "The Barnyard",
+  "address": "Kings Arms Lane, Ringwood, BH24 1AH",
+  "price": "Сенсорная зона 4–18 мес. £4.50. Основная зона от 18 мес. £7.50.",
+  "family": "Отдельная запись на каждого ребёнка. Тариф взрослого не указан.",
+  "booking": "90 мин. Страница сеансов требует онлайн-бронь, FAQ допускает вход при наличии мест. Бронируйте заранее.",
+  "sessions": []
+ },
+ {
+  "id": 23,
+  "lat": 50.84903,
+  "lng": -1.780706,
+  "city": "Ringwood",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.freedom-leisure.co.uk/centres/ringwood-health-and-leisure/ringwood-playzone/",
+   "https://ringwood.digitickets.co.uk/event-tickets/45211",
+   "https://ringwood.digitickets.co.uk/faqs"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "PlayZone · Ringwood Health & Leisure",
+  "address": "Parsonage Barn Lane, Ringwood, BH24 1PX",
+  "price": "Многоуровневый soft play до 12 лет. До года £1.90 • 1–2 года £5.40 • от 2 лет £7.50.",
+  "family": "До года бесплатно с платным билетом брата или сестры. До двух взрослых на семью, тариф не указан.",
+  "booking": "75 мин. Бронь рекомендована, возможна оплата на месте. Зарегистрируйте автомобиль на стойке.",
+  "sessions": []
+ },
+ {
+  "id": 24,
+  "lat": 50.800615,
+  "lng": -1.890706,
+  "city": "Ringwood",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.littlebugssoftplay.co.uk/"
+  ],
+  "status": "",
+  "type": "play",
+  "name": "Little Bugs Soft Play",
+  "address": "380 Ringwood Road, Ferndown, BH22 9AU",
+  "price": "0–4 мес. бесплатно. С 5 мес. до шестого дня рождения £4.95.",
+  "family": "Взрослые бесплатно. Скидка на второго ребёнка не указана.",
+  "booking": "Только живая очередь, оплата картой. Для детей до 2 лет есть отдельная зона.",
+  "sessions": []
+ },
+ {
+  "id": 25,
+  "lat": 50.72928,
+  "lng": -1.815467,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/activities/family-activities/parent-and-toddler-groups/all-saints-toddler-group",
+   "https://bcp.mumbler.co.uk/playgroups/playgroups-in-bournemouth/",
+   "https://www.facebook.com/allsaintschurchsouthbourne/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Parent & Toddler",
+  "church": "All Saints Church",
+  "address": "Lower Hall, Oxford Avenue, Southbourne, BH6 5EH",
+  "sessions": [
+   {
+    "day": "Вт",
+    "time": "10:00–11:30",
+    "age": "0–4 года",
+    "price": "£2 за семью",
+    "term": "Да",
+    "booking": "Без записи",
+    "title": ""
+   }
+  ],
+  "note": "Угощения включены. BCP указывает Castlemain Avenue, вход в нижний зал со стороны Oxford Avenue.",
+  "contact": "01202 253983"
+ },
+ {
+  "id": 26,
+  "lat": 50.763944,
+  "lng": -1.91471,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://bcp.mumbler.co.uk/cornerstone-church-sunshine-rainbows-playgroup/",
+   "https://www.cornerstonechurchbournemouth.org/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Sunshine & Rainbows",
+  "church": "Cornerstone Church",
+  "address": "Holloway Avenue, West Howe, BH11 9JR",
+  "sessions": [
+   {
+    "day": "Вт",
+    "time": "10:00–11:30",
+    "age": "0–5 лет",
+    "price": "?",
+    "term": "?",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "По местному каталогу. Уточните дату у церкви.",
+  "contact": "01202 578840"
+ },
+ {
+  "id": 27,
+  "lat": 50.758948,
+  "lng": -1.869224,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://duck-crimson-hn4f.squarespace.com/new-page",
+   "https://www.achurchnearyou.com/church/18393/service-and-events/events/548217/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Bright Stars",
+  "church": "Holy Epiphany Church",
+  "address": "46 Castle Lane West, Bournemouth, BH9 3JT",
+  "sessions": [
+   {
+    "day": "Вт",
+    "time": "13:30–15:00",
+    "age": "До школы",
+    "price": "Пожертвование £1 за семью",
+    "term": "Да",
+    "booking": "Без записи",
+    "title": ""
+   }
+  ],
+  "note": "Индекс BH9 3JT взят со страницы прихода вместо BH9 3LH.",
+  "contact": "01202 612337"
+ },
+ {
+  "id": 28,
+  "lat": 50.755442,
+  "lng": -1.888471,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://bcp.mumbler.co.uk/teddy-bears-club-at-st-thomas-church-bournemouth/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Teddy Bears Club",
+  "church": "St Thomas’ Church",
+  "address": "Western Avenue, Ensbury Park, BH10 5BN",
+  "sessions": [
+   {
+    "day": "Вт",
+    "time": "13:15–14:45",
+    "age": "0–5 лет",
+    "price": "£1 за встречу",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "По каталогу. В церковном зале, есть перекус.",
+  "contact": "01202 519735"
+ },
+ {
+  "id": 29,
+  "lat": 50.757827,
+  "lng": -1.923979,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://bcp.mumbler.co.uk/destiny-tots/",
+   "https://www.destinylifechurch.org.uk/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Destiny Tots",
+  "church": "Destiny Life Church",
+  "address": "25A Elliott Road, West Howe, BH11 8LQ",
+  "sessions": [
+   {
+    "day": "Ср",
+    "time": "10:00–12:00",
+    "age": "Малыши",
+    "price": "?",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "Местный каталог даёт расписание. Подтвердите дату у церкви.",
+  "contact": "BCP Mumbler"
+ },
+ {
+  "id": 30,
+  "lat": 50.734315,
+  "lng": -1.860478,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://butterfly-plum-g5aw.squarespace.com/about/kids-families",
+   "https://bcp.mumbler.co.uk/tots-st-andrews-charminster/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Tots St Andrews",
+  "church": "St Andrew’s Centre",
+  "address": "123 Shelbourne Road, Charminster, BH8 8RD",
+  "sessions": [
+   {
+    "day": "Ср",
+    "time": "10:00–11:30",
+    "age": "0–4 года",
+    "price": "Бесплатно",
+    "term": "Да",
+    "booking": "Без записи",
+    "title": ""
+   }
+  ],
+  "note": "Церковь подтверждает утреннее время. Игры, творчество и перекус.",
+  "contact": "St Andrew’s"
+ },
+ {
+  "id": 31,
+  "lat": 50.720601,
+  "lng": -1.860803,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://bcp.mumbler.co.uk/inspire-play-cafe/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Inspire Play Cafe",
+  "church": "St Swithun’s Church",
+  "address": "Gervis Road, Bournemouth, BH1 3ED",
+  "sessions": [
+   {
+    "day": "Ср",
+    "time": "10:30–12:00",
+    "age": "Малыши",
+    "price": "Бесплатно",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "По каталогу. В кофейной зоне можно сделать пожертвование.",
+  "contact": "01202 241077"
+ },
+ {
+  "id": 32,
+  "lat": 50.727801,
+  "lng": -1.796629,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.citygate.church/kids",
+   "https://bcp.mumbler.co.uk/little-acorns-baby-and-toddler-group/",
+   "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/activities/family-activities/parent-and-toddler-groups/little-acorns-at-citygate-southbourne"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Little Acorns",
+  "church": "Citygate Church",
+  "address": "Tuckton Road, Southbourne, BH6 3HT",
+  "sessions": [
+   {
+    "day": "Чт",
+    "time": "15:00–16:30",
+    "age": "До школы",
+    "price": "£1 за семью",
+    "term": "Да",
+    "booking": "Без записи",
+    "title": ""
+   }
+  ],
+  "note": "По BCP возраст 0–3 года. Напитки и перекус включены.",
+  "contact": "Citygate Kids"
+ },
+ {
+  "id": 33,
+  "lat": 50.729363,
+  "lng": -1.84811,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://stclems.church/",
+   "https://bcp.mumbler.co.uk/tots-playgroup-st-clements-church/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Tots Group",
+  "church": "St Clement’s Church",
+  "address": "St Clement’s Road, Boscombe, BH1 4DZ",
+  "sessions": [
+   {
+    "day": "Чт",
+    "time": "08:45–10:15",
+    "age": "0–4 года",
+    "price": "?",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "По каталогу. «Free play» означает свободную игру. Цена не указана.",
+  "contact": "01202 909313"
+ },
+ {
+  "id": 34,
+  "lat": 50.721084,
+  "lng": -1.892717,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.stmikeschurch.org/families",
+   "https://bcp.mumbler.co.uk/st-mikes-church-toddler-group/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Tea and Toys",
+  "church": "St Mike’s Church",
+  "address": "Poole Road, Bournemouth, BH2 5QU",
+  "sessions": [
+   {
+    "day": "Чт",
+    "time": "10:00–12:00",
+    "age": "Малыши",
+    "price": "?",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "Parent & Toddler Group. Еда и напитки отдельно. jo@stmikeschurch.org",
+  "contact": "St Mike’s"
+ },
+ {
+  "id": 35,
+  "lat": 50.749144,
+  "lng": -1.86035,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.foursaints.org/sanctuary-kids",
+   "https://bcp.mumbler.co.uk/little-treasures-toddler-groups/",
+   "https://www.helpandkindness.co.uk/service/7374/little-treasures-at-st-francis"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Little Treasures",
+  "church": "St Francis of Assisi",
+  "address": "470–478 Charminster Road, Bournemouth, BH8 9SH",
+  "sessions": [
+   {
+    "day": "Чт",
+    "time": "09:00–11:00",
+    "age": "0–4 года",
+    "price": "£2 за семью",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "Вторая группа прихода в Winton по понедельникам, № 38.",
+  "contact": "Four Saints"
+ },
+ {
+  "id": 36,
+  "lat": 50.76821,
+  "lng": -1.932116,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.stbarnabasbearwood.org.uk/childrens-and-families",
+   "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/activities/family-activities/parent-and-toddler-groups/parent-and-toddler-group-st-barnabas-church"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Seedlings",
+  "church": "St Barnabas Church",
+  "address": "King John Avenue, Bearwood, BH11 9TF",
+  "sessions": [
+   {
+    "day": "Чт",
+    "time": "09:15–10:30",
+    "age": "0–4 года",
+    "price": "Пожертвование £1 за семью",
+    "term": "Да",
+    "booking": "Без записи",
+    "title": ""
+   },
+   {
+    "day": "Чт",
+    "time": "10:45–12:00",
+    "age": "0–4 года",
+    "price": "Пожертвование £1 за семью",
+    "term": "Да",
+    "booking": "Без записи",
+    "title": ""
+   }
+  ],
+  "note": "Две отдельные встречи. Игры, музыка, поделки и перекус.",
+  "contact": "St Barnabas"
+ },
+ {
+  "id": 37,
+  "lat": 50.72824,
+  "lng": -1.842092,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://bcp.mumbler.co.uk/little-stars-toddler-group/",
+   "https://boscombebaptist.co.uk/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Little Stars",
+  "church": "Boscombe Baptist Church",
+  "address": "Church Hall, 26 Palmerston Road, Boscombe, BH1 4HS",
+  "sessions": [
+   {
+    "day": "Пт",
+    "time": "09:30–10:45",
+    "age": "Малыши",
+    "price": "Пожертвование £1 по желанию",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "По каталогу. Уточните, продолжаются ли встречи.",
+  "contact": "01202 393252"
+ },
+ {
+  "id": 38,
+  "lat": 50.738667,
+  "lng": -1.876224,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/activities/family-activities/parent-and-toddler-groups/little-treasures-toddler-group-at-st-lukes",
+   "https://www.foursaints.org/sanctuary-kids"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Little Treasures",
+  "church": "St Luke’s Church",
+  "address": "St Luke’s Road, Winton, BH3 7LR",
+  "sessions": [
+   {
+    "day": "Пн",
+    "time": "10:00–11:30",
+    "age": "0–5 лет",
+    "price": "£2 за семью",
+    "term": "Да",
+    "booking": "Без записи",
+    "title": ""
+   }
+  ],
+  "note": "Напитки и перекус включены. По четвергам встреча в другой церкви, № 35.",
+  "contact": "BCP Council"
+ },
+ {
+  "id": 39,
+  "lat": 50.725411,
+  "lng": -1.808441,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.immanuelsouthbourne.org/children"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Penguins",
+  "church": "Immanuel Church",
+  "address": "120 Southbourne Road, Southbourne, BH6 3QJ",
+  "sessions": [
+   {
+    "day": "Пн",
+    "time": "09:30–11:00",
+    "age": "До 4 лет",
+    "price": "£2.50 за 1–2 детей, ещё £0.50 за каждого",
+    "term": "Да",
+    "booking": "Без записи",
+    "title": ""
+   },
+   {
+    "day": "Чт",
+    "time": "09:30–11:00",
+    "age": "До 4 лет",
+    "price": "£2.50 за 1–2 детей, ещё £0.50 за каждого",
+    "term": "Да",
+    "booking": "Без записи",
+    "title": ""
+   }
+  ],
+  "note": "При первом визите заполняют контактную форму.",
+  "contact": "01202 424994"
+ },
+ {
+  "id": 40,
+  "lat": 50.75263,
+  "lng": -1.849637,
+  "city": "Bournemouth",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.achurchnearyou.com/church/18407/about-us/",
+   "https://www.facebook.com/stpaulsthroop",
+   "https://www.lions105d.org.uk/public/News09-12.pdf#page=4"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Little Lambs",
+  "church": "St Paul’s Church",
+  "address": "Landford Way, Throop, BH8 0NY",
+  "sessions": [
+   {
+    "day": "Ср",
+    "time": "09:30–10:45",
+    "age": "До 3 лет",
+    "price": "?",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   },
+   {
+    "day": "Ср",
+    "time": "11:00–12:15",
+    "age": "До 5 лет",
+    "price": "?",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "Сведения об очереди старые. Спросите о местах.",
+  "contact": "01202 525525"
+ },
+ {
+  "id": 41,
+  "lat": 50.741741,
+  "lng": -1.964354,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://beacononline.co.uk/youth-and-childrens-work/",
+   "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/activities/family-activities/parent-and-toddler-groups/the-beacon-church-toddler-group",
+   "https://beacononline.co.uk/wp-content/uploads/2023/12/Toddlers.png",
+   "https://beacononline.co.uk/wp-content/uploads/2026/02/Under1s.png"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Church Cherubs",
+  "church": "Beacon Church Centre",
+  "address": "1–3 Mitchell Road, Canford Heath, BH17 8UE",
+  "sessions": [
+   {
+    "day": "Пн",
+    "time": "10:00–11:30",
+    "age": "0–3½ года",
+    "price": "£3 за семью¹",
+    "term": "Да",
+    "booking": "?",
+    "title": "Church Cherubs"
+   },
+   {
+    "day": "Пн",
+    "time": "13:00–14:00",
+    "age": "До 1 года",
+    "price": "£1 за семью",
+    "term": "?",
+    "booking": "Нужна бронь",
+    "title": "Under 1s"
+   }
+  ],
+  "note": "¹ До 6 мес. и первая встреча бесплатно утром. Днём только до года.",
+  "contact": "07456 534338"
+ },
+ {
+  "id": 42,
+  "lat": 50.708123,
+  "lng": -1.938136,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.lilliputchurch.org.uk/children-young-people-and-families/cherubs/",
+   "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/activities/family-activities/parent-and-toddler-groups/cherubs-baby-and-toddler-group"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Cherubs",
+  "church": "Holy Angels Church Hall",
+  "address": "Lilliput Road, Lilliput, BH14 8JX",
+  "sessions": [
+   {
+    "day": "Пн",
+    "time": "10:00–11:30",
+    "age": "До школы",
+    "price": "£1.50 для взрослых и детей по BCP",
+    "term": "Да",
+    "booking": "Онлайн для каждого",
+    "title": ""
+   }
+  ],
+  "note": "Только по записи через Diary. Уточните итог за семью при брони.",
+  "contact": "01202 708567"
+ },
+ {
+  "id": 43,
+  "lat": 50.727759,
+  "lng": -1.930374,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.parkstonebaptistchurch.co.uk/mumsandtoddlers.htm",
+   "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/childcare/parent-toddler-groups/little-seedlings-parent-and-toddler-group",
+   "https://mapcarta.com/W410236582"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Little Seedlings",
+  "church": "Parkstone Baptist Church",
+  "address": "11 Loch Road, Parkstone, BH14 9EX",
+  "sessions": [
+   {
+    "day": "Пн",
+    "time": "10:00–11:30",
+    "age": "0–4 года",
+    "price": "Взнос £2 за семью",
+    "term": "Да",
+    "booking": "Без записи",
+    "title": ""
+   }
+  ],
+  "note": "Нет встреч в майские праздничные пн. У церкви указан Loch Road, по BCP дом 10, по карте 11.",
+  "contact": "07518 248044"
+ },
+ {
+  "id": 44,
+  "lat": 50.711338,
+  "lng": -1.916816,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://bcp.mumbler.co.uk/teddies-toddler-group/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Teddies",
+  "church": "All Saints’ Church Hall",
+  "address": "28 Western Road, Branksome Park, BH13 7BP",
+  "sessions": [
+   {
+    "day": "Пн",
+    "time": "14:00–15:30",
+    "age": "Малыши",
+    "price": "?",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "По каталогу. Уточните у организаторов, открыта ли группа.",
+  "contact": "01202 701822"
+ },
+ {
+  "id": 45,
+  "lat": 50.738047,
+  "lng": -2.028101,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/activities/family-activities/parent-and-toddler-groups/first-steps-toddler-group",
+   "https://bcp.mumbler.co.uk/first-steps-lytchett-minster-st-dunstans-upton/",
+   "https://www.facebook.com/groups/649727955041177/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "First Steps",
+  "church": "St Dunstan’s Church",
+  "address": "Church Lounge, Poole Road, Upton, BH16 5JA",
+  "sessions": [
+   {
+    "day": "Вт",
+    "time": "09:00–12:00",
+    "age": "0–5 лет",
+    "price": "Вход и горячий напиток бесплатно",
+    "term": "Да",
+    "booking": "Без записи",
+    "title": ""
+   }
+  ],
+  "note": "Рядом с Co-op. За перекус небольшая доплата.",
+  "contact": "01202 624622"
+ },
+ {
+  "id": 46,
+  "lat": 50.741827,
+  "lng": -2.004038,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.achurchnearyou.com/church/9758/service-and-events/events/800476/"
+  ],
+  "status": "Уточните дату",
+  "type": "group",
+  "name": "PlayZone",
+  "church": "Christ Church Creekmoor",
+  "address": "28 Northmead Drive, Creekmoor, BH17 7XZ",
+  "sessions": [
+   {
+    "day": "Вт",
+    "time": "13:00–14:30",
+    "age": "0–4½ года",
+    "price": "£2 за семью",
+    "term": "Да",
+    "booking": "Написать в Facebook",
+    "title": ""
+   }
+  ],
+  "note": "В календаре прихода есть, на сайте группы нет. Сверьте дату.",
+  "contact": "01202 267427"
+ },
+ {
+  "id": 47,
+  "lat": 50.741827,
+  "lng": -2.004038,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.christchurchcreekmoor.org/children-families-and-youth"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Chatterbox",
+  "church": "Christ Church Creekmoor",
+  "address": "28 Northmead Drive, Creekmoor, BH17 7XZ",
+  "sessions": [
+   {
+    "day": "Ср",
+    "time": "09:30–11:00",
+    "age": "Малыши",
+    "price": "£2 за семью",
+    "term": "Да",
+    "booking": "Facebook, с пн",
+    "title": "Chatterbox"
+   },
+   {
+    "day": "Ср",
+    "time": "11:15–12:30",
+    "age": "До 1 года",
+    "price": "?",
+    "term": "?",
+    "booking": "?",
+    "title": "Under One’s"
+   }
+  ],
+  "note": "Утром запись в группе Chatterbox. Вторая встреча для мам с младенцами.",
+  "contact": "01202 267427"
+ },
+ {
+  "id": 48,
+  "lat": 50.76386,
+  "lng": -1.998609,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/childcare/parent-toddler-groups/broadstone-urc-toddler-group"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Broadstone URC Toddler Group",
+  "church": "United Reformed Church",
+  "address": "Higher Blandford Road, Broadstone, BH18 9AB",
+  "sessions": [
+   {
+    "day": "Ср",
+    "time": "14:00–16:00",
+    "age": "0–4 года",
+    "price": "£1 за семью",
+    "term": "Да",
+    "booking": "Можно прийти",
+    "title": ""
+   }
+  ],
+  "note": "Август закрыт. Приходите в часы группы, уточните наличие мест.",
+  "contact": "01202 683546"
+ },
+ {
+  "id": 49,
+  "lat": 50.714246,
+  "lng": -2.079869,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://thelighthousefamilychurch.squarespace.com/kids-youth",
+   "https://bcp.mumbler.co.uk/playgroups/thursday-playgroups/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Little Lights",
+  "church": "Lighthouse Family Church",
+  "address": "D22, Station Road, Admiralty Park, Holton Heath, BH16 6HX",
+  "sessions": [
+   {
+    "day": "Чт",
+    "time": "10:00–11:30",
+    "age": "До школы",
+    "price": "Пожертвование £1 за семью",
+    "term": "Да",
+    "booking": "Без записи",
+    "title": ""
+   }
+  ],
+  "note": "Церковь указывает четверг, каталог — 1-й и 3-й четверг. Сверьте дату.",
+  "contact": "01202 628965"
+ },
+ {
+  "id": 50,
+  "lat": 50.721685,
+  "lng": -1.939393,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.achurchnearyou.com/church/9407/service-and-events/events/478878/",
+   "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/childcare/parent-toddler-groups/st-lukes-church-parent-and-toddler-group",
+   "https://www.facebook.com/stlukestoddlers/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Toddler Group",
+  "church": "St Luke’s Parkstone",
+  "address": "Wellington Road, Parkstone, BH14 9LF",
+  "sessions": [
+   {
+    "day": "Чт",
+    "time": "10:00–11:30",
+    "age": "0–5 лет",
+    "price": "£2.50 за семью по прайсу BCP",
+    "term": "Да",
+    "booking": "Живая очередь",
+    "title": ""
+   }
+  ],
+  "note": "В описании BCP также £2. Если трудно оплатить, спросите о скидке.",
+  "contact": "01202 717268"
+ },
+ {
+  "id": 51,
+  "lat": 50.732311,
+  "lng": -1.978035,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://bcp.mumbler.co.uk/tiddlers-toddlers-group/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Tiddlers",
+  "church": "Longfleet Baptist Church",
+  "address": "138 Wimborne Road, Oakdale, Poole, BH15 3DH",
+  "sessions": [
+   {
+    "day": "Чт",
+    "time": "09:45–11:45",
+    "age": "0–5 лет",
+    "price": "£2 за пару, ещё ребёнок £0.50, взрослый £1",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "По каталогу. Вход с Marnhull Road. Пара — взрослый с ребёнком.",
+  "contact": "01202 246403"
+ },
+ {
+  "id": 52,
+  "lat": 50.71341,
+  "lng": -1.988794,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://stjamespoole.org/community/families/",
+   "https://stjamespoole.org/contact/",
+   "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/activities/family-activities/parent-and-toddler-groups/little-jemms-stay-and-play-cafe-at-st-james-church"
+  ],
+  "status": "Пауза",
+  "type": "group",
+  "name": "Little Jemms",
+  "church": "St James’ Church",
+  "address": "Church Street, Poole, BH15 1JP",
+  "sessions": [
+   {
+    "day": "Пт",
+    "time": "09:30–11:00",
+    "age": "0–5 лет",
+    "price": "Пожертвование £2",
+    "term": "Да",
+    "booking": "Без записи",
+    "title": ""
+   }
+  ],
+  "note": "ПАУЗА до Рождества. Указано обычное время BCP. Ждите объявления о возобновлении.",
+  "contact": "01202 677117"
+ },
+ {
+  "id": 53,
+  "lat": 50.729105,
+  "lng": -1.940914,
+  "city": "Poole",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.stjohnspoole.com/children",
+   "https://www.fid.bcpcouncil.gov.uk/family-information-directory/directory/childcare/parent-toddler-groups/st-johns-toddler-group-parkstone",
+   "https://poole.mumbler.co.uk/playgroups/playgroups-in-poole/"
+  ],
+  "status": "Возможна очередь",
+  "type": "group",
+  "name": "St John’s Toddler Group",
+  "church": "St John’s Church",
+  "address": "384 Ashley Road, Parkstone, BH14 0AA",
+  "sessions": [
+   {
+    "day": "Пт",
+    "time": "10:00–11:30",
+    "age": "0–5 лет",
+    "price": "?",
+    "term": "Да",
+    "booking": "Сначала звонок",
+    "title": ""
+   }
+  ],
+  "note": "ВОЗМОЖНА ОЧЕРЕДЬ. Спросите Rosamund о свободных местах.",
+  "contact": "01202 732997"
+ },
+ {
+  "id": 54,
+  "lat": 50.854571,
+  "lng": -1.767639,
+  "city": "Ringwood",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.churchdirectory.co.uk/churches/hampshire/ringwood/church-of-st-mary-and-all-saints",
+   "https://www.loveukraineringwood.co.uk/_files/ugd/31bffa_8aeac8c7f3ed421c8f23c900356011df.pdf#page=9"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Diddy Dunkers",
+  "church": "St John’s Church Hall",
+  "address": "Linford Road, Poulner, Ringwood, BH24 1TY",
+  "sessions": [
+   {
+    "day": "Пн",
+    "time": "09:15–11:00",
+    "age": "Малыши",
+    "price": "Пожертвование £1 по памятке",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "В расписании старт в 09:15, в местной памятке в 09:00. Уточните взнос.",
+  "contact": "Church Directory"
+ },
+ {
+  "id": 55,
+  "lat": 50.842432,
+  "lng": -1.787199,
+  "city": "Ringwood",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.salvationarmy.org.uk/ringwood",
+   "https://www.loveukraineringwood.co.uk/_files/ugd/31bffa_8aeac8c7f3ed421c8f23c900356011df.pdf#page=9"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Parent & Tots",
+  "church": "Ringwood Salvation Army",
+  "address": "Christchurch Road, Ringwood, BH24 1DL",
+  "sessions": [
+   {
+    "day": "Вт",
+    "time": "09:30–11:30",
+    "age": "Малыши",
+    "price": "£1.50 за вход по памятке",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "Церковь указывает начало. Окончание и взнос из местной памятки, уточните.",
+  "contact": "01425 472909"
+ },
+ {
+  "id": 56,
+  "lat": 50.844043,
+  "lng": -1.787746,
+  "city": "Ringwood",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://urc.org.uk/church-directory/trinity-united-church-ringwood/",
+   "https://www.loveukraineringwood.co.uk/_files/ugd/31bffa_8aeac8c7f3ed421c8f23c900356011df.pdf#page=9",
+   "https://secure.toolkitfiles.co.uk/clients/39848/sitedata/files/New-Forest-Whats-On-doc.pdf?htrs=#page=7"
+  ],
+  "status": "Не подтверждено",
+  "type": "group",
+  "name": "Little Lambs",
+  "church": "Trinity United Church",
+  "address": "Trinity Centre, Christchurch Road, Ringwood, BH24 1DH",
+  "sessions": [
+   {
+    "day": "Ср",
+    "time": "10:00–11:30",
+    "age": "Малыши",
+    "price": "£2 за вход по памятке",
+    "term": "Да",
+    "booking": "Facebook по памятке",
+    "title": ""
+   }
+  ],
+  "note": "Работу группы уточните. В старом справочнике £1.50. Адрес подтверждён.",
+  "contact": "01425 461440"
+ },
+ {
+  "id": 57,
+  "lat": 50.831627,
+  "lng": -1.833907,
+  "city": "Ringwood",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.achurchnearyou.com/church/18439/service-and-events/"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Parent & Toddler Group",
+  "church": "All Saints, St Leonards & St Ives",
+  "address": "Church Hall, Ringwood Road, St Ives, Ringwood, BH24 2NS",
+  "sessions": [
+   {
+    "day": "Ср",
+    "time": "09:30–11:00",
+    "age": "Малыши",
+    "price": "Пожертвование £1.50 за семью",
+    "term": "Да",
+    "booking": "?",
+    "title": ""
+   }
+  ],
+  "note": "Приход указывает BH24 2NS. Игрушки, перекус и песни.",
+  "contact": "01425 489898"
+ },
+ {
+  "id": 58,
+  "lat": 50.857981,
+  "lng": -1.759907,
+  "city": "Ringwood",
+  "checked": "2026-12-18",
+  "sources": [
+   "https://www.poulnerchapel.org.uk/pop-up-n-play",
+   "https://www.poulnerchapel.org.uk/pbc-kids"
+  ],
+  "status": "",
+  "type": "group",
+  "name": "Pop-Up ’n’ Play",
+  "church": "Poulner Baptist Chapel",
+  "address": "Linford Road, Hangersley, Ringwood, BH24 3HZ",
+  "sessions": [
+   {
+    "day": "Пт",
+    "time": "10:00–11:30",
+    "age": "До школы",
+    "price": "?",
+    "term": "Да",
+    "booking": "Запись на сайте",
+    "title": ""
+   },
+   {
+    "day": "Пт",
+    "time": "13:00–14:30",
+    "age": "До школы",
+    "price": "?",
+    "term": "Да",
+    "booking": "Запись на сайте",
+    "title": ""
+   }
+  ],
+  "note": "Две сессии. Прежнее название — Poppets. Выберите утро или день.",
+  "contact": "01425 473388"
+ }
+]
