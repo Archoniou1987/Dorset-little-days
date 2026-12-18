@@ -50,3 +50,20 @@ main{display:flex;flex-direction:column;height:calc(100dvh - 63px)}aside{flex:no
 #list,.listing #canvas{display:none}.listing aside{flex:1}.listing #list{display:block}
 #canvas{flex:1}#key{padding:8px 12px;bottom:23px;left:10px}#fit{top:10px;right:10px}
 .citytag{font-size:12px}.pin{font-size:12px}dialog{max-height:89dvh}article{padding:20px}}
+.bundle .pin{background:#204455;box-shadow:0 0 0 4px #ffffff80,0 2px 6px #17294955;font-size:15px}
+@media(max-width:740px){
+ main:not(.listing){display:grid;grid-template-rows:auto min(46dvh,92vw) minmax(0,1fr)}
+ main:not(.listing) aside{display:contents}
+ .filters{grid-row:1}
+ #canvas{grid-row:2}
+ main:not(.listing) #list{display:block;grid-row:3;background:white;min-height:0}
+ .row{padding:12px 14px}
+ #key{font-size:11px;padding:6px 9px;bottom:18px;pointer-events:none}
+ #fit{font-size:12px;padding:7px 10px}
+ .leaflet-control-attribution{font-size:9px!important}
+}
+@media(max-width:740px){
+ main:not(.listing){grid-template-columns:minmax(0,1fr)}
+ .citytag{font-size:11px;padding:2px 5px;border-width:1px}
+ #key{bottom:18px}
+}

@@ -19,16 +19,31 @@ const num=p=>'<span class="num '+p.type+'">'+p.id+'</span>'
 function fit(){
  if(!visible.length)return
  map.invalidateSize()
- map.fitBounds(visible.map(coord),{padding:[44,53],maxZoom:visible.length===1?15:13,animate:false})
+ map.fitBounds(visible.map(coord),{padding:map.getSize().x<550?[25,31]:[56,75],maxZoom:visible.length===1?15:13,animate:false})
 }
 function draw(){
  layer.clearLayers()
- if(!map.getCenter || !visible.length)return
+ if(!visible.length)return
  const sz=map.getSize(), gap=sz.x<550?29:33, used=[]
- if(map.getZoom()<13.4)for(const [x,y,name] of [[718,1925,'Poole'],[1360,1900,'Bournemouth'],[1810,300,'Ringwood'],[1110,825,'Ferndown']]){
+ const labels=sz.x<550?[[575,1950,'Poole'],[1500,1920,'Bournemouth'],[1530,405,'Ringwood']]:[[643,1872,'Poole'],[1360,1860,'Bournemouth'],[1680,293,'Ringwood'],[1110,825,'Ferndown']]
+ if(map.getZoom()<13.4)for(const [x,y,name] of labels){
   L.marker(project(x,y),{interactive:false,keyboard:false,zIndexOffset:-900,icon:L.divIcon({className:'',iconSize:[0,0],html:'<div class="citytag">'+name+'</div>'})}).addTo(layer)
  }
+ const groups=[]
  for(const p of visible){
+  const point=map.latLngToContainerPoint(coord(p))
+  const group=sz.x<550 && map.getZoom()<14 && groups.find(g=>g.point.distanceTo(point)<44)
+  if(group)group.items.push(p)
+  else groups.push({point,items:[p]})
+ }
+ for(const {items} of groups){
+  const p=items[0]
+  if(items.length>1){
+   const count=items.length
+   const cluster=L.marker(coord(p),{title:count+' мест',icon:L.divIcon({className:'bundle',html:'<span class="pin">'+count+'</span>',iconSize:[36,36]})}).addTo(layer)
+   cluster.on('click',()=>{map.fitBounds(items.map(coord),{padding:[36,36],maxZoom:15,animate:false});draw()})
+   continue
+  }
   const origin=map.latLngToContainerPoint(coord(p))
   if(origin.x< -15||origin.y< -15||origin.x>sz.x+15||origin.y>sz.y+15)continue
   let pos=origin
@@ -61,7 +76,7 @@ function render(refit=true){
  $('#fav').classList.toggle('on',fav);$('#browse').classList.toggle('on',!fav)
  all('[data-cat]').forEach(b=>b.classList.toggle('on',b.dataset.cat===category))
  $('#list').innerHTML=visible.map(p=>'<div class="row"><button data-open="'+p.id+'">'+num(p)+'<div><b>'+esc(p.name)+'</b><small>'+esc(p.church||p.address)+'</small>'+flag(p)+'<div class="when">'+esc(p.sessions.map(s=>s.day+' '+s.time).join(' · '))+'</div></div></button><button data-save="'+p.id+'" aria-label="Избранное '+p.id+'" aria-pressed="'+saved.has(p.id)+'" class="heart '+(saved.has(p.id)?'saved':'')+'">'+(saved.has(p.id)?'♥':'♡')+'</button></div>').join('')||'<p class="empty">Нет подходящих мест. Измените фильтры или добавьте места в избранное.</p>'
- if(refit)fit()
+ if(refit){fit();$('#list').scrollTop=0}
  draw()
 }
 function popup(content){
@@ -98,7 +113,8 @@ $('#day').onchange=()=>{if($('#day').value)category='group';render()}
 $('.close').onclick=()=>info.close()
 info.onclick=e=>{if(e.target===info)info.close()}
 info.onclose=()=>history.replaceState(null,'',location.pathname)
-$('#about').onclick=()=>popup('<h2 id="title">О карте</h2><p>Оранжевые номера — игровые кафе и центры, бирюзовые — церковные группы. Нажмите номер для цен, расписания и маршрута.</p><p>Линии ведут к центрам почтовых индексов. Точный вход ищите по адресу. Фильтр по дню показывает обычное расписание групп, включая группы на паузе. В каникулы возможны отмены.</p><p>Избранное хранится на этом устройстве. Дата сверки и источники указаны в каждой карточке. Неуказанная цена не означает бесплатный вход.</p><small>Postcodes.io • © Esri, HERE, Garmin, INCREMENT P, USGS, METI/NASA, NGA, OpenStreetMap contributors, GIS User Community.</small>')
+$('#about').onclick=()=>popup('<h2 id="title">О карте</h2><p>Оранжевые номера — игровые кафе и центры, бирюзовые — церковные группы. Нажмите номер для цен, расписания и маршрута.</p><p>Тёмные кружки показывают количество мест. Нажмите, чтобы приблизить. Линии ведут к центрам почтовых индексов. Точный вход ищите по адресу. Фильтр по дню показывает обычное расписание групп, включая группы на паузе. В каникулы возможны отмены.</p><p>Избранное хранится на этом устройстве. Дата сверки и источники указаны в каждой карточке. Неуказанная цена не означает бесплатный вход.</p><small>Postcodes.io • © Esri, HERE, Garmin, INCREMENT P, USGS, METI/NASA, NGA, OpenStreetMap contributors, GIS User Community.</small>')
+new ResizeObserver(()=>{if($('#map').offsetWidth)map.invalidateSize()}).observe($('#canvas'))
 map.fitBounds(bounds)
 fetch('places.json').then(r=>r.json()).then(data=>{
  places=data;render()
