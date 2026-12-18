@@ -25,7 +25,7 @@ function draw(){
  layer.clearLayers()
  if(!visible.length)return
  const sz=map.getSize(), gap=sz.x<550?29:33, used=[]
- const labels=sz.x<550?[[575,1950,'Poole'],[1500,1920,'Bournemouth'],[1530,405,'Ringwood']]:[[643,1872,'Poole'],[1360,1860,'Bournemouth'],[1680,293,'Ringwood'],[1110,825,'Ferndown']]
+ const labels=sz.x<550?[[655,1870,'Poole'],[1500,1920,'Bournemouth'],[1530,405,'Ringwood']]:[[643,1872,'Poole'],[1360,1860,'Bournemouth'],[1680,293,'Ringwood'],[1110,825,'Ferndown']]
  if(map.getZoom()<13.4)for(const [x,y,name] of labels){
   L.marker(project(x,y),{interactive:false,keyboard:false,zIndexOffset:-900,icon:L.divIcon({className:'',iconSize:[0,0],html:'<div class="citytag">'+name+'</div>'})}).addTo(layer)
  }

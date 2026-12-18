@@ -48,7 +48,7 @@ main{display:flex;flex-direction:column;height:calc(100dvh - 63px)}aside{flex:no
 .cats,.pair{margin-top:6px}.search{padding:8px 10px}input{font-size:16px}select,.cats button{padding:8px;font-size:13px}
 .summary{min-height:39px}#toggle{display:block;background:var(--teal);color:white;padding:7px 13px}
 #list,.listing #canvas{display:none}.listing aside{flex:1}.listing #list{display:block}
-#canvas{flex:1}#key{padding:8px 12px;bottom:23px;left:10px}#fit{top:10px;right:10px}
+#canvas{flex:1}#key{display:none;padding:8px 12px;bottom:23px;left:10px}#fit{top:10px;right:10px}
 .citytag{font-size:12px}.pin{font-size:12px}dialog{max-height:89dvh}article{padding:20px}}
 .bundle .pin{background:#204455;box-shadow:0 0 0 4px #ffffff80,0 2px 6px #17294955;font-size:15px}
 @media(max-width:740px){
